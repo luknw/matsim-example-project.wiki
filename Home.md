@@ -1,3 +1,4 @@
+# Status updates
 ## 2020-03-16 -> 2020-03-22
 This week:
 * created this repo with example MATSim project
@@ -9,3 +10,10 @@ This week:
 
 Next week:
 * waiting for further instructions and project guidelines
+
+# TODO
+* load Cracow from OSM, visualise and screencast it
+* measure traffic intensity
+* automatic traffic metrics
+* traffic lights control
+* traffic lights optimisation
