@@ -1,5 +1,3 @@
-# Status Updates
-
 ## 2020-03-16 -> 2020-03-22
 This week:
 * created this repo with example MATSim project
