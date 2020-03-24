@@ -1,4 +1,4 @@
-# Project status updates
+# Status Updates
 
 ## 2020-03-16 -> 2020-03-22
 This week:
